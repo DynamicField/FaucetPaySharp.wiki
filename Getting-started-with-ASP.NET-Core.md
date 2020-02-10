@@ -38,4 +38,4 @@ public class HomeController : Controller
 
 ***
 
-Congratulations! You can now learn to use the **FaucetPayClient* in the [[Using the API]] page!
+Congratulations! You can now learn to use the `FaucetPayClient` in the [[Using the API]] page!

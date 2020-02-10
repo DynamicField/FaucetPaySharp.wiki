@@ -1,6 +1,6 @@
 ## Making transactions
 
-You can make a transaction, using the `Send` method:
+You can make a transaction using the `Send` method:
 ```cs
 await client.Send(10, "Address", FaucetPayClient.Bitcoin); // Normal transaction
 await client.Send(2, "Address", FaucetPayClient.Bitcoin, true); // Referral transaction

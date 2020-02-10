@@ -11,6 +11,8 @@ services.AddFaucetPaySharp(config =>
     config.ApiKey = "MyApiKey";
 });
 ```
+(Note: Avoid storing your API key directly in code, a better option would be to use `appsetings.json` to store the API key.)
+
 The `FaucetPayClient` will be added to your dependencies map, and you can now **use it** using **dependency injection**.
 
 ## Use it

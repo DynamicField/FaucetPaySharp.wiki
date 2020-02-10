@@ -2,8 +2,8 @@
 
 You can make a transaction, using the `Send` method:
 ```cs
-await client.Send(10, "SomeAddress", FaucetPayClient.Bitcoin); // Normalt transaction
-await client.Send(2, "SomeAddress", FaucetPayClient.Bitcoin, true); // Referral transaction
+await client.Send(10, "Address", FaucetPayClient.Bitcoin); // Normalt transaction
+await client.Send(2, "Address", FaucetPayClient.Bitcoin, true); // Referral transaction
 ```
 * The **first argument** (`1`) is the **amount to send in satoshis**..
 * The **second argument** (`"SomeAddress"`) is the **address to send to**. 

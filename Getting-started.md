@@ -4,7 +4,7 @@ If you're using **ASP.NET Core**, **[[follow this tutorial instead|Getting start
 
 First, add the [`FaucetPaySharp` NuGet package](https://www.nuget.org/packages/FaucetPaySharp/) to your project, if you haven't done so.
 
-Let's start by creating the `FaucetPayClient`, which will be used to use the API :
+Then, just create the `FaucetPayClient`, which will be used to use the API :
 ```cs
 var client = FaucetPayClient.Create(new ApiConfig
 {
